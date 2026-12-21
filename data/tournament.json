@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:49:07Z",
+  "fetchedAt": "2026-12-21T00:19:48Z",
   "competitionId": "248e73e3-1cb8-4d50-b17b-a495c449b1f8",
   "competitionName": "UCGGLoL Summer Showdown '26",
   "definitions": [
@@ -217678,6 +217678,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3a813a56-1475-40ee-9505-11cb9cd76153",
+      "stageName": "Season Phase 2",
+      "stageIndex": 2,
+      "roundNumber": 2,
+      "bestOf": 3,
+      "outcome": "FORFEIT",
+      "playedAt": "2026-12-20T10:52:35.111141Z",
+      "endedAt": "2026-12-20T10:52:35.111141Z",
+      "sides": [
+        {
+          "slot": 1,
+          "entrantId": "49e8b07d-2e2a-4fb9-a462-3257746a75df",
+          "name": "MRCX",
+          "logoUrl": "https://media.ezmode.gg/teams/49e8b07d-2e2a-4fb9-a462-3257746a75df/logo/a6cb0d91-bc02-4441-8a9f-52d8188c8815.jpg",
+          "score": 0,
+          "result": "LOSS",
+          "winner": false
+        },
+        {
+          "slot": 2,
+          "entrantId": "3345459d-f05f-4645-964c-8dcccf3c246b",
+          "name": "Wood V",
+          "logoUrl": "https://media.ezmode.gg/teams/3345459d-f05f-4645-964c-8dcccf3c246b/logo/a532d9e5-6cf0-46fa-b690-6330fb6f2f04.jpg",
+          "score": 2,
+          "result": "FORFEIT",
+          "winner": true
+        }
+      ],
+      "games": []
     }
   ]
 }
